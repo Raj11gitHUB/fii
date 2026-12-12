@@ -6,6 +6,9 @@ on:
     # GitHub's scheduler can lag by several minutes to an hour during busy periods,
     # so treat this as "sometime in the evening IST", not exact.
     - cron: "50 14 * * 1-5"
+    - cron: "30 16 * * *"   # 10:00 PM IST
+    - cron: "30 19 * * *"   # 1:00 AM IST
+    - cron: "30 1 * * *"    # 7:00 AM IST
   workflow_dispatch: {}   # lets you manually trigger a run from the Actions tab, for testing
 
 permissions:
